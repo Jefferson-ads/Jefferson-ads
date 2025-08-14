@@ -1,4 +1,8 @@
-## Hi there 👋
+#### 🙋‍♂️ 
+
+Olá! Me chamo Jefferson, tenho 19 anos e sou estudante de Análise e Desenvolvimento de Sistemas.  
+Estou iniciando minha jornada na área de tecnologia,  Gosto de aprender coisas novas e explorar como a tecnologia pode transformar.
+
 
 <!--
 **Jefferson-ads/Jefferson-ads** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
